@@ -4,13 +4,14 @@ Computer Science student at **BRAC University**, Dhaka, working towards becoming
 **Full Stack Engineer**. I build modern, responsive web apps, mostly with React, Next.js and
 TypeScript, and I like projects with a strong visual or interactive side: 3D, animation, sound.
 
-[LinkedIn](https://www.linkedin.com/in/shahariarakram)
+[Portfolio](https://finexsss.github.io) · [LinkedIn](https://www.linkedin.com/in/shahariarakram)
 
 ### Projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [khichuri](https://github.com/FinexSSS/khichuri) | Python toolkit for code-mixed Bangla/Banglish/English text: word-level language ID (96.8% on the ICON benchmark vs 94.2% for a BiLSTM), Banglish → Bangla transliteration, [live demo](https://finexsss.github.io/khichuri/) running in the browser via WebAssembly | Python, Pyodide, GitHub Actions |
+| [jukto](https://github.com/FinexSSS/jukto) | Checks which Bangla conjuncts a font renders with HarfBuzz, in the browser; [leaderboard](https://finexsss.github.io/jukto/) of 14 Bangla fonts on the 335 conjuncts that occur in real text | TypeScript, HarfBuzz (WebAssembly), React |
 | [StartSmart](https://github.com/FinexSSS/StartSmart) | Startup feasibility and resource planning platform with 20 modules: budgets, break-even, risk, SWOT, roadmap, business plan export | React, TypeScript, Supabase, Tailwind, shadcn/ui, Recharts, React Three Fiber |
 | [HyperCopy](https://github.com/FinexSSS/HyperCopy) | Fast Windows file copier: per-file I/O strategies (unbuffered IOCP for large files), "Paste with HyperCopy" in Explorer, progress window and CLI dashboard; about 3.4× faster than Explorer on 161k files | Rust, Win32 API, Tauri, TypeScript, ratatui |
 | BanglaGuard *(private)* | Thesis data labelling platform: three annotators labelling 107,417 bi-script Bangla comments, with quotas, progress tracking and CSV export | Next.js, Neon Postgres, Vercel |
