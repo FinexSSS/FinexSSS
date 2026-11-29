@@ -10,6 +10,7 @@ TypeScript, and I like projects with a strong visual or interactive side: 3D, an
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [khichuri](https://github.com/FinexSSS/khichuri) | Python toolkit for code-mixed Bangla/Banglish/English text: word-level language ID (96.8% on the ICON benchmark vs 94.2% for a BiLSTM), Banglish → Bangla transliteration, [live demo](https://finexsss.github.io/khichuri/) running in the browser via WebAssembly | Python, Pyodide, GitHub Actions |
 | [StartSmart](https://github.com/FinexSSS/StartSmart) | Startup feasibility and resource planning platform with 20 modules: budgets, break-even, risk, SWOT, roadmap, business plan export | React, TypeScript, Supabase, Tailwind, shadcn/ui, Recharts, React Three Fiber |
 | [HyperCopy](https://github.com/FinexSSS/HyperCopy) | Fast Windows file copier: per-file I/O strategies (unbuffered IOCP for large files), "Paste with HyperCopy" in Explorer, progress window and CLI dashboard; about 3.4× faster than Explorer on 161k files | Rust, Win32 API, Tauri, TypeScript, ratatui |
 | BanglaGuard *(private)* | Thesis data labelling platform: three annotators labelling 107,417 bi-script Bangla comments, with quotas, progress tracking and CSV export | Next.js, Neon Postgres, Vercel |
@@ -28,4 +29,5 @@ TypeScript, and I like projects with a strong visual or interactive side: 3D, an
 - **Backend & data:** Node.js, Express, Next.js API routes, PHP, REST APIs, PostgreSQL (Neon, Supabase), MongoDB, MySQL
 - **Mobile:** Flutter
 - **Desktop & systems:** Rust, Win32 API (IOCP, overlapped I/O), Tauri
+- **NLP:** n-gram language models, HMMs, transliteration, Bangla Unicode
 - **Tools:** Git, GitHub, Vite, Bun, npm, Vercel, VS Code
