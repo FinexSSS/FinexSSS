@@ -1,0 +1,12 @@
+{
+  "name": "finexsss-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "banner": "node scripts/banner.mjs",
+    "recent": "node scripts/recent.mjs"
+  },
+  "devDependencies": {
+    "harfbuzzjs": "^1.6.4"
+  }
+}

@@ -1,27 +1,41 @@
-## Hi, I'm Shahariar Akram
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Shahariar Akram. Computer Science, BRAC University, Dhaka. Full-stack web apps, systems tools in Rust, language tools for Bangla." src="assets/banner-light.svg" width="100%">
+</picture>
 
-Computer Science student at **BRAC University**, Dhaka, working towards becoming a
-**Full Stack Engineer**. I build modern, responsive web apps, mostly with React, Next.js and
-TypeScript, and I like projects with a strong visual or interactive side: 3D, animation, sound.
+Computer Science student at BRAC University in Dhaka. I build full-stack web apps with React and
+Next.js, systems tools in Rust, and language tools for Bangla.
 
-[Portfolio](https://finexsss.github.io) · [LinkedIn](https://www.linkedin.com/in/shahariarakram)
+**[Portfolio](https://finexsss.github.io)** · [LinkedIn](https://www.linkedin.com/in/shahariarakram)
 
-### Projects
+### Selected work
 
-| Project | What it is | Built with |
+| Project | What it is | Result |
 | --- | --- | --- |
-| [khichuri](https://github.com/FinexSSS/khichuri) | Python toolkit for code-mixed Bangla/Banglish/English text: word-level language ID (96.8% on the ICON benchmark vs 94.2% for a BiLSTM), Banglish → Bangla transliteration, [live demo](https://finexsss.github.io/khichuri/) running in the browser via WebAssembly | Python, Pyodide, GitHub Actions |
-| [jukto](https://github.com/FinexSSS/jukto) | Checks which Bangla conjuncts a font renders with HarfBuzz, in the browser; [leaderboard](https://finexsss.github.io/jukto/) of 14 Bangla fonts on the 335 conjuncts that occur in real text | TypeScript, HarfBuzz (WebAssembly), React |
-| [StartSmart](https://github.com/FinexSSS/StartSmart) | Startup feasibility and resource planning platform with 20 modules: budgets, break-even, risk, SWOT, roadmap, business plan export | React, TypeScript, Supabase, Tailwind, shadcn/ui, Recharts, React Three Fiber |
-| [HyperCopy](https://github.com/FinexSSS/HyperCopy) | Fast Windows file copier: per-file I/O strategies (unbuffered IOCP for large files), "Paste with HyperCopy" in Explorer, progress window and CLI dashboard; about 3.4× faster than Explorer on 161k files | Rust, Win32 API, Tauri, TypeScript, ratatui |
-| BanglaGuard *(private)* | Thesis data labelling platform: three annotators labelling 107,417 bi-script Bangla comments, with quotas, progress tracking and CSV export | Next.js, Neon Postgres, Vercel |
-| [Personal Yggdrasil](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor) | Personal social activity data shown as a growing 3D tree you can explore | SvelteKit, Threlte (Three.js), Supabase |
-| [নিশিপদ্ম Nishipoddo](https://github.com/FinexSSS/theuntoldname) | Interactive Bangla poem: 13 animated scenes, hidden discoveries, music-reactive visuals | React, TypeScript, TanStack Start, Canvas, Web Audio API |
-| [Shared Traditions in Bangladesh](https://github.com/FinexSSS/cst308project) | Journal-style research website for a CST308 project on shared festivals, Baul songs and belonging | React, TypeScript, TanStack Start, shadcn/ui |
-| [CSE420 Compiler Lab Guide](https://github.com/FinexSSS/CSE420-Lab-Summer26-BRACU-) | Interactive Flex/Bison study guide: line-by-line explanations, LALR(1) stack animation, viva flashcards | React, Vite, Framer Motion |
-| [University Advising System](https://github.com/FinexSSS/CSE370-Advising-System) | CSE370 project, built solo: applications and admissions, add/drop with seat, prerequisite and time-clash checks, schedules, faculty approval and grades | PHP, MySQL |
-| [Midnight Aurora](https://github.com/FinexSSS/midnight-aurora-proposal) | Interactive proposal card with an animated night sky, Bangla poetry, music and confetti | React, Vite, Tailwind |
-| [RoadLedger](https://github.com/FinexSSS/Rent-a-car-tracking) | Offline-first app tracking a rent-a-car business's daily earnings, expenses and maintenance | Flutter, Dart, Hive |
+| [khichuri](https://github.com/FinexSSS/khichuri) | Python toolkit for code-mixed Bangla, Banglish and English: word-level language ID and Banglish → Bangla transliteration · [demo](https://finexsss.github.io/khichuri/) | 96.8% language-ID accuracy on the ICON benchmark; a BiLSTM trained on it scores 94.2% |
+| [jukto](https://github.com/FinexSSS/jukto) | Checks which Bangla conjuncts a font renders, with HarfBuzz running in the browser · [live](https://finexsss.github.io/jukto/) | 14 Bangla fonts compared on the 335 conjuncts that occur in real text |
+| [HyperCopy](https://github.com/FinexSSS/HyperCopy) | Fast Windows file copier in Rust, with "Paste with HyperCopy" in Explorer's menu | 3.4× faster than Explorer on 160,998 files (24 GB) |
+| BanglaGuard *(private)* | Labelling platform for my CSE400 thesis: three annotators, quotas, progress tracking, CSV export | 107,417 bi-script Bangla comments |
+| [University Advising System](https://github.com/FinexSSS/CSE370-Advising-System) | CSE370 project, built solo in PHP and MySQL: admissions, advising, prerequisites, time clashes, grades | A seat is checked and taken in one statement, so it cannot be double-booked |
+| [RoadLedger](https://github.com/FinexSSS/Rent-a-car-tracking) | Offline-first Flutter app for a small rent-a-car business's daily accounts | Works without a server; money kept in integer paisa |
+
+### More projects
+
+- [StartSmart](https://github.com/FinexSSS/StartSmart): startup feasibility and planning platform with 20 modules (team project; React, TypeScript, Supabase)
+- [নিশিপদ্ম Nishipoddo](https://github.com/FinexSSS/theuntoldname): interactive Bangla poem with 13 animated scenes and music-reactive visuals
+- [CSE420 Compiler Lab Guide](https://github.com/FinexSSS/CSE420-Lab-Summer26-BRACU-): Flex/Bison study guide with an LALR(1) stack animation · [live](https://cse420lab1.vercel.app)
+- [Personal Yggdrasil](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor): social activity data as a growing 3D tree (SvelteKit, Threlte)
+- [Shared Traditions in Bangladesh](https://github.com/FinexSSS/cst308project): journal-style research website for CST308
+
+### Recently updated
+
+<!-- recent:start -->
+- [StartSmart](https://github.com/FinexSSS/StartSmart) · Startup feasibility & resource planning platform with 20 modules: budgets, break-even, risk, SWOT, roadmap, business plan export. React, TypeScript, Supabase. <sub>(2026-11-29)</sub>
+- [jukto](https://github.com/FinexSSS/jukto) · Does your font render Bangla conjuncts? HarfBuzz-based checker and a leaderboard of Bangla fonts. <sub>(2026-11-29)</sub>
+- [yggdrasil-16-social-activity-monitor](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor) · Personal Yggdrasil: visualises personal social activity data as a growing 3D tree you can explore. SvelteKit, Threlte (Three.js), Supabase. <sub>(2026-11-29)</sub>
+- [khichuri](https://github.com/FinexSSS/khichuri) · Toolkit for code-mixed Bangla/Banglish/English text: word-level language ID, Unicode normalization, selective transliteration. <sub>(2026-11-29)</sub>
+- [CSE370-Advising-System](https://github.com/FinexSSS/CSE370-Advising-System) · University course advising system in PHP and MySQL: applications and admissions, add/drop with seat, prerequisite and time-clash checks, schedules, faculty approval and grades. Built for CSE370 (Database Systems). <sub>(2026-10-27)</sub>
+<!-- recent:end -->
 
 ### Tech
 
@@ -32,3 +46,5 @@ TypeScript, and I like projects with a strong visual or interactive side: 3D, an
 - **Desktop & systems:** Rust, Win32 API (IOCP, overlapped I/O), Tauri
 - **NLP:** n-gram language models, HMMs, transliteration, Bangla Unicode
 - **Tools:** Git, GitHub, Vite, Bun, npm, Vercel, VS Code
+
+<sub>The banner is text shaped with HarfBuzz and saved as vector paths ([`scripts/banner.mjs`](scripts/banner.mjs)); the list above updates daily through GitHub Actions.</sub>
