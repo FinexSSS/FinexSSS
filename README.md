@@ -12,6 +12,7 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 
 | Project | What it is | Result |
 | --- | --- | --- |
+| [uddhar](https://github.com/FinexSSS/uddhar) | Rescues photos and videos from failing SD cards and USB drives: ddrescue-style imaging, then file carving (Rust, Windows) | On a simulated failing card, 99% of the data in 1 min 43 s; a copy that retries every bad sector takes 3 h |
 | [khichuri](https://github.com/FinexSSS/khichuri) | Python toolkit for code-mixed Bangla, Banglish and English: word-level language ID and Banglish → Bangla transliteration · [demo](https://finexsss.github.io/khichuri/) | 96.8% language-ID accuracy on the ICON benchmark; a BiLSTM trained on it scores 94.2% |
 | [jukto](https://github.com/FinexSSS/jukto) | Checks which Bangla conjuncts a font renders, with HarfBuzz running in the browser · [live](https://finexsss.github.io/jukto/) | 14 Bangla fonts compared on the 335 conjuncts that occur in real text |
 | [HyperCopy](https://github.com/FinexSSS/HyperCopy) | Fast Windows file copier in Rust, with "Paste with HyperCopy" in Explorer's menu | 3.4× faster than Explorer on 160,998 files (24 GB) |
