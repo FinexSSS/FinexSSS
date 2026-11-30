@@ -23,7 +23,7 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 
 - [StartSmart](https://github.com/FinexSSS/StartSmart): startup feasibility and planning platform with 20 modules (React, TypeScript, Supabase)
 - [নিশিপদ্ম Nishipoddo](https://github.com/FinexSSS/theuntoldname): interactive Bangla poem with 13 animated scenes and music-reactive visuals
-- [CSE420 Compiler Lab Guide](https://github.com/FinexSSS/CSE420-Lab-Summer26-BRACU-): Flex/Bison study guide with an LALR(1) stack animation · [live](https://cse420lab1.vercel.app)
+- [CSE420 Compiler Lab Guide](https://github.com/FinexSSS/CSE420-Lab-Summer26-BRACU-): Flex/Bison study guide with an LALR(1) stack animation · [live](https://finexsss.github.io/CSE420-Lab-Summer26-BRACU-/)
 - [Personal Yggdrasil](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor): social activity data as a growing 3D tree (SvelteKit, Threlte)
 - [Shared Traditions in Bangladesh](https://github.com/FinexSSS/cst308project): journal-style research website for CST308
 
