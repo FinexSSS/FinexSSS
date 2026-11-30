@@ -31,11 +31,11 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 ### Recently updated
 
 <!-- recent:start -->
-- [StartSmart](https://github.com/FinexSSS/StartSmart) · Startup feasibility & resource planning platform with 20 modules: budgets, break-even, risk, SWOT, roadmap, business plan export. React, TypeScript, Supabase. <sub>(2026-11-29)</sub>
-- [jukto](https://github.com/FinexSSS/jukto) · Does your font render Bangla conjuncts? HarfBuzz-based checker and a leaderboard of Bangla fonts. <sub>(2026-11-29)</sub>
-- [yggdrasil-16-social-activity-monitor](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor) · Personal Yggdrasil: visualises personal social activity data as a growing 3D tree you can explore. SvelteKit, Threlte (Three.js), Supabase. <sub>(2026-11-29)</sub>
-- [khichuri](https://github.com/FinexSSS/khichuri) · Toolkit for code-mixed Bangla/Banglish/English text: word-level language ID, Unicode normalization, selective transliteration. <sub>(2026-11-29)</sub>
-- [CSE370-Advising-System](https://github.com/FinexSSS/CSE370-Advising-System) · University course advising system in PHP and MySQL: applications and admissions, add/drop with seat, prerequisite and time-clash checks, schedules, faculty approval and grades. Built for CSE370 (Database Systems). <sub>(2026-10-27)</sub>
+- [khichuri](https://github.com/FinexSSS/khichuri) · Toolkit for code-mixed Bangla/Banglish/English text: word-level language ID, Unicode normalization, selective transliteration. <sub>(2026-11-30)</sub>
+- [yggdrasil-16-social-activity-monitor](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor) · Personal Yggdrasil: visualises personal social activity data as a growing 3D tree you can explore. SvelteKit, Threlte (Three.js), Supabase. <sub>(2026-11-30)</sub>
+- [theuntoldname](https://github.com/FinexSSS/theuntoldname) · নিশিপদ্ম (Nishipoddo): an interactive Bangla poem with animated scenes and music-reactive visuals. React, TypeScript, TanStack Start, Web Audio API. <sub>(2026-11-30)</sub>
+- [jukto](https://github.com/FinexSSS/jukto) · Does your font render Bangla conjuncts? HarfBuzz-based checker and a leaderboard of Bangla fonts. <sub>(2026-11-30)</sub>
+- [cst308project](https://github.com/FinexSSS/cst308project) · Shared Traditions in Bangladesh: journal-style research website for the BRAC University CST308 course. React, TypeScript, TanStack Start. <sub>(2026-11-30)</sub>
 <!-- recent:end -->
 
 ### Contributions
