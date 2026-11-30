@@ -1,0 +1,36 @@
+name: Update contribution snake
+
+on:
+  schedule:
+    - cron: "47 3 * * *" # daily, half an hour after the recent-repos update
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Colours match the banner: amber on cream (light) and gold on near-black (dark).
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#1d1b16&color_dots=#ebe5d6,#f3dca6,#e3b65a,#c98f1c,#a86f00
+            assets/snake-dark.svg?color_snake=#f2ede3&color_dots=#1f1c15,#4a3812,#8a6514,#c48f1e,#f0b429
+      - name: Commit if changed
+        run: |
+          git add assets/snake-light.svg assets/snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update contribution snake"
+            git pull --rebase
+            git push
+          fi

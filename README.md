@@ -17,7 +17,7 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 | [HyperCopy](https://github.com/FinexSSS/HyperCopy) | Fast Windows file copier in Rust, with "Paste with HyperCopy" in Explorer's menu | 3.4× faster than Explorer on 160,998 files (24 GB) |
 | BanglaGuard *(private)* | Labelling platform for my CSE400 thesis: three annotators, quotas, progress tracking, CSV export | 107,417 bi-script Bangla comments |
 | [University Advising System](https://github.com/FinexSSS/CSE370-Advising-System) | CSE370 project, built solo in PHP and MySQL: admissions, advising, prerequisites, time clashes, grades | A seat is checked and taken in one statement, so it cannot be double-booked |
-| [RoadLedger](https://github.com/FinexSSS/Rent-a-car-tracking) | Offline-first Flutter app for a small rent-a-car business's daily accounts | Works without a server; money kept in integer paisa |
+| [RoadLedger](https://github.com/FinexSSS/Rent-a-car-tracking) | Offline-first Flutter app for a small rent-a-car business: daily trips, expenses, maintenance and monthly profit per car · [demo](https://finexsss.github.io/Rent-a-car-tracking/) | No server: data stays on the phone, with backup and restore as text |
 
 ### More projects
 
@@ -37,6 +37,13 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 - [CSE370-Advising-System](https://github.com/FinexSSS/CSE370-Advising-System) · University course advising system in PHP and MySQL: applications and admissions, add/drop with seat, prerequisite and time-clash checks, schedules, faculty approval and grades. Built for CSE370 (Database Systems). <sub>(2026-10-27)</sub>
 <!-- recent:end -->
 
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img alt="My GitHub contributions over the past year, animated as a snake eating the squares" src="assets/snake-light.svg" width="100%">
+</picture>
+
 ### Tech
 
 - **Languages:** JavaScript, TypeScript, Python, C, C++, C#, SQL, Dart, Rust, PHP
@@ -47,4 +54,4 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 - **NLP:** n-gram language models, HMMs, transliteration, Bangla Unicode
 - **Tools:** Git, GitHub, Vite, Bun, npm, Vercel, VS Code
 
-<sub>The banner is text shaped with HarfBuzz and saved as vector paths ([`scripts/banner.mjs`](scripts/banner.mjs)); the list above updates daily through GitHub Actions.</sub>
+<sub>The banner is text shaped with HarfBuzz and saved as vector paths ([`scripts/banner.mjs`](scripts/banner.mjs)); the recently updated list and the contribution snake are regenerated daily by GitHub Actions.</sub>
