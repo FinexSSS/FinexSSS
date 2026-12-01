@@ -31,11 +31,11 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 ### Recently updated
 
 <!-- recent:start -->
+- [HyperCopy](https://github.com/FinexSSS/HyperCopy) · Fast Windows file copier in Rust: per-file I/O strategies (unbuffered IOCP for large files), Explorer 'Paste with HyperCopy', Tauri progress window and a CLI dashboard. <sub>(2026-12-01)</sub>
+- [Rent-a-car-tracking](https://github.com/FinexSSS/Rent-a-car-tracking) · RoadLedger: offline-first Flutter app for a rent-a-car business: daily trips, earnings, expenses, maintenance, monthly profit, backup. Live web demo. <sub>(2026-12-01)</sub>
 - [khichuri](https://github.com/FinexSSS/khichuri) · Toolkit for code-mixed Bangla/Banglish/English text: word-level language ID, Unicode normalization, selective transliteration. <sub>(2026-11-30)</sub>
+- [uddhar](https://github.com/FinexSSS/uddhar) · Rescue photos and videos from failing SD cards and USB drives: ddrescue-style imaging and file carving, in Rust <sub>(2026-11-30)</sub>
 - [yggdrasil-16-social-activity-monitor](https://github.com/FinexSSS/yggdrasil-16-social-activity-monitor) · Personal Yggdrasil: visualises personal social activity data as a growing 3D tree you can explore. SvelteKit, Threlte (Three.js), Supabase. <sub>(2026-11-30)</sub>
-- [theuntoldname](https://github.com/FinexSSS/theuntoldname) · নিশিপদ্ম (Nishipoddo): an interactive Bangla poem with animated scenes and music-reactive visuals. React, TypeScript, TanStack Start, Web Audio API. <sub>(2026-11-30)</sub>
-- [jukto](https://github.com/FinexSSS/jukto) · Does your font render Bangla conjuncts? HarfBuzz-based checker and a leaderboard of Bangla fonts. <sub>(2026-11-30)</sub>
-- [cst308project](https://github.com/FinexSSS/cst308project) · Shared Traditions in Bangladesh: journal-style research website for the BRAC University CST308 course. React, TypeScript, TanStack Start. <sub>(2026-11-30)</sub>
 <!-- recent:end -->
 
 ### Contributions
