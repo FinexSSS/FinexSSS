@@ -31,11 +31,11 @@ Next.js, systems tools in Rust, and language tools for Bangla.
 ### Recently updated
 
 <!-- recent:start -->
+- [what-ate-my-disk](https://github.com/FinexSSS/what-ate-my-disk) · See what is filling your Windows drives, in plain words, and free space safely <sub>(2026-12-04)</sub>
 - [Rent-a-car-tracking](https://github.com/FinexSSS/Rent-a-car-tracking) · RoadLedger: offline-first Flutter app for a rent-a-car business: daily trips, earnings, expenses, maintenance, monthly profit, backup. Live web demo. <sub>(2026-12-04)</sub>
 - [HyperCopy](https://github.com/FinexSSS/HyperCopy) · Fast Windows file copier in Rust: per-file I/O strategies (unbuffered IOCP for large files), Explorer 'Paste with HyperCopy', Tauri progress window and a CLI dashboard. <sub>(2026-12-03)</sub>
 - [CSE370-Advising-System](https://github.com/FinexSSS/CSE370-Advising-System) · University course advising system in PHP and MySQL: applications and admissions, add/drop with seat, prerequisite and time-clash checks, schedules, faculty approval and grades. Built for CSE370 (Database Systems). <sub>(2026-12-03)</sub>
 - [CSE420-Lab-Summer26-BRACU-](https://github.com/FinexSSS/CSE420-Lab-Summer26-BRACU-) · Interactive study guide for the CSE420 compiler lab (Flex/Bison): line-by-line code explanations, LALR(1) stack animation, viva flashcards. React + Vite. <sub>(2026-12-03)</sub>
-- [StartSmart](https://github.com/FinexSSS/StartSmart) · Startup feasibility and resource planning platform with 20 modules: budgets, break-even, risk, SWOT, roadmap, business plan export. React, TypeScript, Supabase. <sub>(2026-12-03)</sub>
 <!-- recent:end -->
 
 ### Contributions
